@@ -1,0 +1,33 @@
+# Core dependencies
+numpy==1.24.3
+scipy>=1.10.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+
+# PyTorch - Ajuster selon votre CUDA
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# WhisperX et dépendances audio
+transformers>=4.36.0
+pyannote.audio>=3.1.0
+faster-whisper==0.10.1
+
+# Outils de téléchargement et traitement
+yt-dlp>=2024.12.0
+ffmpeg-python>=0.2.0
+
+# API et utilitaires
+mistralai>=1.0.0
+tqdm>=4.66.0
+
+# WhisperX - Version stable spécifique
+git+https://github.com/m-bain/whisperx.git@v3.1.1
+
+# Optionnel mais recommandé
+pyyaml>=6.0  # Pour configuration YAML
+python-dotenv>=1.0.0  # Pour variables d'environnement
+
+# Phase 2 - Diarisation et analyse avancée
+pyannote.audio>=3.1.0  # Déjà inclus mais requis pour VAD et diarisation
+speechbrain>=0.5.16  # Pour modèles de diarisation additionnels (optionnel)

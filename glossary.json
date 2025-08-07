@@ -1,0 +1,116 @@
+{
+  "_comment": "Glossaire pour la traduction turc-français de la série Emanet",
+  
+  "termes_famille": {
+    "anne": "maman",
+    "anneciğim": "ma chère maman",
+    "baba": "papa",
+    "babacığım": "mon cher papa",
+    "abla": "grande sœur",
+    "ablacığım": "ma chère sœur",
+    "abi": "grand frère",
+    "kardeş": "frère/sœur",
+    "kardeşim": "mon frère/ma sœur",
+    "teyze": "tante (côté maternel)",
+    "hala": "tante (côté paternel)",
+    "dayı": "oncle (côté maternel)",
+    "amca": "oncle (côté paternel)",
+    "yenge": "belle-sœur",
+    "enişte": "beau-frère",
+    "dede": "grand-père",
+    "nine": "grand-mère",
+    "torun": "petit-fils/petite-fille",
+    "yeğen": "neveu/nièce"
+  },
+  
+  "titres_respect": {
+    "bey": "monsieur",
+    "hanım": "madame",
+    "beyefendi": "monsieur (formel)",
+    "hanımefendi": "madame (formel)",
+    "hoca": "maître/professeur",
+    "öğretmen": "professeur",
+    "doktor": "docteur",
+    "avukat": "avocat",
+    "hakim": "juge",
+    "komiser": "commissaire"
+  },
+  
+  "expressions_courantes": {
+    "inşallah": "si Dieu le veut",
+    "maşallah": "que Dieu protège",
+    "Allah'a şükür": "Dieu merci",
+    "hayırlı olsun": "que ce soit béni",
+    "kolay gelsin": "bon courage",
+    "afiyet olsun": "bon appétit",
+    "geçmiş olsun": "prompt rétablissement",
+    "başınız sağ olsun": "mes condoléances",
+    "Allah rahmet eylesin": "que Dieu ait son âme",
+    "hoş geldin": "bienvenue",
+    "hoş bulduk": "merci de nous accueillir"
+  },
+  
+  "termes_affection": {
+    "canım": "mon cœur",
+    "hayatım": "ma vie",
+    "aşkım": "mon amour",
+    "sevgilim": "mon/ma chéri(e)",
+    "birtanem": "mon unique",
+    "güzelim": "ma belle/mon beau",
+    "tatlım": "mon/ma doux/douce",
+    "kuzum": "mon agneau (terme affectueux)",
+    "yavrum": "mon enfant (affectueux)",
+    "ciğerim": "mon foie (très affectueux)"
+  },
+  
+  "lieux_specifiques": {
+    "yalı": "villa au bord de l'eau",
+    "köşk": "manoir",
+    "mahalle": "quartier",
+    "sokak": "rue",
+    "cadde": "avenue",
+    "meydan": "place",
+    "çarşı": "marché",
+    "hastane": "hôpital",
+    "karakol": "commissariat",
+    "okul": "école"
+  },
+  
+  "nourriture": {
+    "çay": "thé",
+    "kahve": "café",
+    "türk kahvesi": "café turc",
+    "baklava": "baklava",
+    "börek": "börek",
+    "dolma": "dolma",
+    "kebap": "kebab",
+    "meze": "meze",
+    "ayran": "ayran",
+    "rakı": "raki"
+  },
+  
+  "expressions_emotionnelles": {
+    "üzülme": "ne sois pas triste",
+    "ağlama": "ne pleure pas",
+    "korkma": "n'aie pas peur",
+    "merak etme": "ne t'inquiète pas",
+    "sakin ol": "calme-toi",
+    "kızma": "ne te fâche pas",
+    "bana güven": "fais-moi confiance",
+    "seni seviyorum": "je t'aime",
+    "özür dilerim": "je suis désolé(e)",
+    "teşekkür ederim": "merci"
+  },
+  
+  "personnages_emanet": {
+    "_comment": "Ajoutez ici les noms des personnages principaux pour cohérence",
+    "Seher": "Seher",
+    "Yaman": "Yaman",
+    "Ziya": "Ziya",
+    "Yusuf": "Yusuf",
+    "Cenger": "Cenger",
+    "Adalet": "Adalet",
+    "İkbal": "Ikbal",
+    "Zuhal": "Zuhal"
+  }
+}
